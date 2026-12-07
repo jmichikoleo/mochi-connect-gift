@@ -1,0 +1,15 @@
+{
+  "format": "mochi-gift-parcel",
+  "version": 1,
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "pIrZvTIfoD3JKBvizjIokg=="
+  },
+  "cipher": "AES-GCM",
+  "index": {
+    "iv": "/i+G2OF2/Qovdmoi",
+    "data": "A3Pl0S8H5QyuJjWSM8TjBHWf5HXxNCWth2Ky8hjr50lLhCE5ePl1hgXJIK9J9Ro9RvoCjvGZTnMbfwgGYXFQlGCkcJ4hM7YUknEaNHf3CWHf6yfv6RHPHtc7kMG5hnAttsqvjZIb6uRPPnQWpwS9CBfdSKjILMhlGhD6+Ik4y9EtLff+A7Bau5gRbbDqMHvcUih7iM4RNFSWX67HjCkQGiMLdf3Hn9p+kvH8dqs1h0OZO+nhA+EM/SSTweWLJBIAQMHuWN8d0r8HpOX10hRadBpzdhfKVBv2LLCBDvjPWMd0QucN3gTCPZ/Vn87TointLb/aOIHgTErXBtCr08gndoCaDLTz1lg9KN4bdqXPohuRi2kEkyzuv0MTpZejyoKS+MqyXe5//kL4/+ikFqsNngSw5UnZtKJfi9LFLIOnxOPY0zYXuQ6Hw4J0jG+U8SWl4pNvpOeTQlvvyEc/pReaLfyOmtoio5JgnwJVfGNOy3Q2KAsNIqJfZpGoctnQh9EghKcnhOdX0rHYoFadALD0mHFsqIkRQC62qa+aQ+sTgMEvnzFEd5sdEDpfL+XSUp4hFpXi3aYeZkAiuZX5QznMVYycxBXDwnNQJNGOQJ6P4+t9H6VQq6GFKeiFCVuJIO1tGTme6LNEzf8LfZs="
+  }
+}
