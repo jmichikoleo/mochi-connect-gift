@@ -1,0 +1,15 @@
+{
+  "format": "mochi-gift-parcel",
+  "version": 1,
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "VWkcuC6EvoJKe5uQxU2DNg=="
+  },
+  "cipher": "AES-GCM",
+  "index": {
+    "iv": "ym/bWkZYeUvxbBlz",
+    "data": "pbyZpgbIQTrpaNnmBeLTo3zWZSY8b4kSNmj1/9C2FiHkksh1tdMjJQ6M+keI2+3GFg1QEVrt1pxLLRGSspJaXD4Kmi1RJxVnX9b4N15eF2ODSv0vbBI9lUkAVERUTHnzdsRbF3cI0CdwDpxfOIF7GnFGxYojguYVTyCTokitxwa/YS5iTbFi0Po0mzzmHULr4nhNlRWHfqwEB31k9y4VjJeWGYv5YzMP8naRwtLwhJWYlg0nKNagtBGvc9oii93WseC6zLLDTwuQE42mA6HcBH/2x73APxxJOBM4AEOkGqTSKYVLJow16NBtSn8ac5bsNBdmMITpg2QGq6KRf+ZE/9LDcxY1VPhrBrw7x5SbZyOjAR1uyEOeUwUXdWuGVfmSuXmUwn9N4wcJ89xkHjw98BlxuT21tNPReNu5H2E6TZPOr/w/vGwKNIHrPgb67kIpqXhpQxBHN8Ac2aJgzMRdSKqZfsI8DSw9BCaGCJlieUW758Lec+o8Fd6pdhxF5Z6tddFSGWoAOfaKRK54pjmy7iccLJ4lJVjv/CiTtvp4o9x2ZeObrGNY3946UiNFY3OrC0PqghTbQiIGk9AgfayaL9Ms+1brYyOZ0wOnNaVZushO3obZ0YltUaktC8jHxQmeH3jalISniNu5SqKxOHunuDhicrxa60dgX98tRM10Y+0JxQ9JtT9HIlimqR+ffg2vv6CKU24XfcKRRgA5XFR1YaemwGZx6Mnn+1mEgqo0sUy8FVdtIJGrpQvWBk+qItWfkyKuWQfdiJYDMhJFZ4CFCzeSIkMvHUqjEXl2E3OuZfAz29QBp5ghP5gx+69EgFdxRqffPXaBXWR+rE8MBGtC9APuqsaz9RtPhQBYwwcCJDbksGYNFuegpLHQHTR1qjEmoKoLftL9rhwdq4aqe0DQxPiqvp07AxpBsoeMMsrkmL0+SH8N2r3m3UFGjcnC/T4="
+  }
+}
